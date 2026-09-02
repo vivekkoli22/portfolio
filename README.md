@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="https://portfolio-git-main-vivekkoli22.vercel.app/">
+  <a href="https://portfolio-phi-vert-79.vercel.app/">
     <img src="https://img.shields.io/badge/Live%20Portfolio-Vercel-black?style=for-the-badge&logo=vercel" alt="Live Portfolio">
   </a>
   <a href="https://github.com/vivekkoli22/portfolio">
@@ -27,7 +27,7 @@
 
 ## 🌐 Live Portfolio
 
-**Live Website:** https://portfolio-git-main-vivekkoli22.vercel.app/
+**Live Website:**[https://portfolio-phi-vert-79.vercel.app/]
 
 **GitHub Repository:** https://github.com/vivekkoli22/portfolio
 
@@ -345,7 +345,7 @@ Focused on:
 
 # 🔗 Connect
 
-- 🌐 Portfolio: https://portfolio-git-main-vivekkoli22.vercel.app/
+- 🌐 Portfolio: https://portfolio-phi-vert-79.vercel.app/
 - 💻 GitHub: https://github.com/vivekkoli22
 - 💼 LinkedIn: https://www.linkedin.com/in/vivek-sonawane-b92655361
 - 📸 Instagram: https://www.instagram.com/vivek_koli22/
